@@ -1,4 +1,3 @@
-BNG-FragileSiteRepair wiki
 
 ## Background 
 Oftentimes, a consensus genome map assembly will result in many contigs (genome maps), which upon inspection (e.g. using IrysView) suggest adjacent contigs have failed to merge due to the presence of fragile sites (co-location of several nicking sites). Bioinformatically, these disjoint contigs can be stitched together, creating a more contiguous assembly; though, arguably, the resulting assembly is no longer _de novo_. 
@@ -8,8 +7,8 @@ Oftentimes, a consensus genome map assembly will result in many contigs (genome 
 ## Types of Fragile Sites
 Genomic locus becomes "fragile" if it sustains multiple nicks from a restriction endonuclease, often resulting in double-stranded breakage. Thus, fragile sites can be predicted _in silico_ based on the number and proximity of neighbouring nicking motifs.  Four types of fragile sites have been define. Types I and II are thought to be most prevalent, while Types III and IV are less likely (at least in human genomes).  
 
-[[image/likely_fsites.jpg]]  
+[[images/likely_fsites.jpg]]  
 
-[[image/lessLikely_fsites.jpg]]  
+[[images/lessLikely_fsites.jpg]]  
 
 
