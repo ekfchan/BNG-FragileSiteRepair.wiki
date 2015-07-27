@@ -1,9 +1,25 @@
 
-## Background 
-Oftentimes, a consensus genome map assembly will result in many contigs (genome maps), which upon inspection (e.g. using IrysView) suggest adjacent contigs have failed to merge due to the presence of fragile sites (co-location of several nicking sites). Bioinformatically, these disjoint contigs can be stitched together, creating a more contiguous assembly; though, arguably, the resulting assembly is no longer _de novo_. 
+[Fragile sites] (../Types-of-Fragile-Sites) can prevent adjacent contigs from merging, reducing the contiguity of consensus genome maps and lowering overall map N50. As fragile sites can be predicted _in silico_ from the reference genome, disjoint contigs co-locating with fragile sites can be bioinformatically stitched together, creating a more contiguous assembly; though, arguably, the resulting consensus maps are no longer _de novo_. 
 
-**BNG-FragileSiteRepair** provides a method for “repairing” these fragile sites. The underlying idea is to stitch together genome maps separated by fragile sites as predicted (_in silico_) from the reference genome. The argument here is that, contigs flanking fragile sites are more likely to have failed assembly-merging for this reason, rather than due to the presence of actual structural variations. In brief, the method first identifies all known fragile sites from the reference genome then seeks (proximally) flanking contigs at these sites and proceeds to joining contig pairs with sufficient support for repair (i.e. based on a set of user-specified parameters: `--wobble`, `--maxfill`, `--maxlab`).  
+**BNG-FragileSiteRepair** provides a method fro stitching together genome maps separated by fragile sites. The argument here is that, contigs flanking fragile sites are more likely to have failed assembly-merging for this reason, than from the presence of actual structural variations. In brief, **BNG-FragileSiteRepair** has the following steps (invoked with the wrapper script [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl)):
 
+1. Optional step to identify all known fragile sites from the reference genome: [`calcFragileSites.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/calcFragileSites.pl)
+    * This requires the provision of a reference genome in FASTA format, via the `--fasta` option   
+    * It outputs a list of predicted fragile sites in BED format   
+    * If fragile sites are already known (e.g. previously predicted from a call to [`calcFragileSites.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/calcFragileSites.pl)), this step can be skipped by providing the BED file with the `--bed` option in [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl)  
 
+2. For computation speed, the data (xmap) is first split into individual reference contigs: [`split_xmap_standalone`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/split_xmap_standalone.pl)  
+
+3. Seek (proximally) flanking genome maps (contigs) at predicted fragile sites, joining map pairs with sufficient support for repair, based on a set of user-specified parameters: `--wobble`, `--maxfill`, `--maxlab`  
+    * [`gapFill.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/gapFill.pl) is the key script in this step.   
+    * It relies on [`extractContigs`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/extractContigs.pl) for pulling out pairs of adjacent contigs overlapping fragile sites, and [`mergeContigs`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/mergeContigs.pl) for merging them.   
+    * Key options are: 
+        - `--wobble`: The number of bases around defined fragile sites to be considered for merging.  
+        - `--maxfill`: The maximum bases to fill in between adjacent genome maps.   
+        - `--maxlab`: The maximum number of labels allowed between adjacent genome maps.  
+
+4. Merge individual fragile-site-repaired anchor maps and output BED files of stitched sites.  
+
+5. Calculate summary cmap statistics on original and fragile-site-repaired consensus genome maps. 
 
 
