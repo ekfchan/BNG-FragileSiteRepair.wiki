@@ -1,8 +1,8 @@
-Fragile sites are genomic regions prone to double-stranded breaks caused by multiple single-stranded endonuclease cleavages (col-location of nicking motifs). There are often proportionately fewer single molecules spanning fragile sites, subsequently leading to contig breakages at the consensus genome map level [**Figure 1**](figure-1).  
+Fragile sites are genomic regions prone to double-stranded breaks caused by multiple single-stranded endonuclease cleavages (col-location of nicking motifs). There are often proportionately fewer single molecules spanning fragile sites, subsequently leading to contig breakages at the consensus genome map level **Figure 1**.  
 
 _____
-** Figure 1.** Predicted fragile sites coinciding with junctions of neighbouring genome maps not merged by the Irys Pipeline. Adjacent genome maps often appear to stop and start at the same label.  
-[[images/example_fsites.pdf]] 
+**Figure 1.** Predicted fragile sites coinciding with junctions of neighbouring genome maps not merged by the Irys Pipeline. Adjacent genome maps often appear to stop and start at the same label.  
+[[images/example_fsites.png]] 
 _____  
 
 
@@ -11,11 +11,11 @@ The script [`calcFragileSites.pl`] (https://github.com/ekfchan/BNG-FragileSiteRe
 
 _____
 **Figure 2.** Type I and Type II fragile Sites.   
-[[images/likely_fsites.pdf]]  
+[[images/likely_fsites.png]]  
 _____
 
 _____
 **Figure 3.** Type III and Type IV Fragile Sites.  
-[[images/lessLikely_fsites.pdf]]  
+[[images/lessLikely_fsites.png]]  
 _____
 
