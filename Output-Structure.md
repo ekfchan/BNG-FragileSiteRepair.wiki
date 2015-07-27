@@ -36,7 +36,7 @@ Obviously, this log file contains the log of the call, and include information s
 
 **reference_GCTCTTC.fsites.bed**  
 
-This is a BED file of predicted fragile sites present in the reference genome. This file is only created when `--fasta <reference.fasta>` is supplied and `--bed` is not.  The types of fragile sites are also indicated; see [Types of Fragile Sites](../Types-of-Fragile-Sites).  
+This is a BED file of predicted fragile sites present in the reference genome. This file is only created when `--fasta <reference.fasta>` is supplied and `--bed` is not.  The types of fragile sites are also indicated; see [Types of Fragile Sites](Types-of-Fragile-Sites).  
 ```bash
 $ head reference_GCTCTTC.fsites.bed
 #Nickase: GCTCTTC
