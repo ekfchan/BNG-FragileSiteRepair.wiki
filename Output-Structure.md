@@ -134,6 +134,10 @@ These are alignment (`xmap`, `_q.cmap`, `_r.cmap`) and stdout (`stdout`) files f
 -----
 
 
+If you are wondering what you can do with these, check out:  
+[**Adding Unaligned CMAPs to Fragile Site Repaired Consensus Genome Maps**](Adding-Unaligned-Maps) and  
+[**Calling Structural Variations**](CCalling-SV).  
+
 
 
 
