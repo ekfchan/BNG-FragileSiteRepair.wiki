@@ -1,6 +1,6 @@
 In order to retain as much information as possible, a call to [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl) produces many output files, in addition to many more intermediary files that are removed after the call.  The aim of this wiki page is to provide a detailed description of the `output_folder` directory specified with `--output <output_folder>`.  
 
-For instance, the following call to `fragileSiteRepair.pl`: 
+For instance, the following call: 
 ```bash
 /path/to/fragileSiteRepair.pl --fasta /path/to/hg19_chromosome.fa --xmap ~/data/DATASET/output/contigs/exp_refineFinal1/alignref_final/EXP_REFINEFINAL1.xmap --qcmap ~/data/DATASET/output/contigs/exp_refineFinal1/alignref_final/EXP_REFINEFINAL1_q.cmap --rcmap ~/data/DATASET/output/contigs/exp_refineFinal1/alignref_final/EXP_REFINEFINAL1_r.cmap --errbin ~/data/DATASET/output/contigs/exp_refineFinal1/alignref_final/EXP_REFINEFINAL1.errbin --output /path/to/output_folder > fsite_call.log
 ```
