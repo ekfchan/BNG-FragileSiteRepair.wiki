@@ -1,5 +1,5 @@
 
-[Fragile sites] (../Types-of-Fragile-Sites) can prevent adjacent contigs from merging, reducing the contiguity of consensus genome maps and lowering overall map N50. As fragile sites can be predicted _in silico_ from the reference genome, disjoint contigs co-locating with fragile sites can be bioinformatically stitched together, creating a more contiguous assembly; though, arguably, the resulting consensus maps are no longer _de novo_. 
+[Fragile sites] (Types-of-Fragile-Sites) can prevent adjacent contigs from merging, reducing the contiguity of consensus genome maps and lowering overall map N50. As fragile sites can be predicted _in silico_ from the reference genome, disjoint contigs co-locating with fragile sites can be bioinformatically stitched together, creating a more contiguous assembly; though, arguably, the resulting consensus maps are no longer _de novo_. 
 
 **BNG-FragileSiteRepair** provides a method fro stitching together genome maps separated by fragile sites. The argument here is that, contigs flanking fragile sites are more likely to have failed assembly-merging for this reason, than from the presence of actual structural variations. In brief, **BNG-FragileSiteRepair** has the following steps (invoked with the wrapper script [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl)):
 
@@ -22,7 +22,7 @@
 
 5. Calculate summary cmap statistics on original and fragile-site-repaired consensus genome maps. 
 
-~~ Many files are created from a call to [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl). The content of the `--output <output folder>` is explained [here](../Output-Structure). 
+~~ Many files are created from a call to [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl). The content of the `--output <output folder>` is explained [here](Output-Structure). 
 
 ### ** TO DO **
 * An additional step to merge the resulting fragile-site-repaired consensus cmap with the list of unaligned cmaps from the original consensus map will be included.  
