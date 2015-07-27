@@ -8,11 +8,11 @@
     * It outputs a list of predicted fragile sites in BED format   
     * If fragile sites are already known (e.g. previously predicted from a call to [`calcFragileSites.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/calcFragileSites.pl)), this step can be skipped by providing the BED file with the `--bed` option in [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl)  
 
-2. For computation speed, the data (xmap) is first split into individual reference contigs: [`split_xmap_standalone`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/split_xmap_standalone.pl)  
+2. For computation speed, the data (xmap) is first split into individual reference contigs: [`split_xmap_standalone.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/split_xmap_standalone.pl)  
 
 3. Seek (proximally) flanking genome maps (contigs) at predicted fragile sites, joining map pairs with sufficient support for repair, based on a set of user-specified parameters: `--wobble`, `--maxfill`, `--maxlab`  
     * [`gapFill.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/gapFill.pl) is the key script in this step.   
-    * It relies on [`extractContigs`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/extractContigs.pl) for pulling out pairs of adjacent contigs overlapping fragile sites, and [`mergeContigs`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/mergeContigs.pl) for merging them.   
+    * It relies on [`extractContigs.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/extractContigs.pl) for pulling out pairs of adjacent contigs overlapping fragile sites, and [`mergeContigs.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/mergeContigs.pl) for merging them.   
     * Key options are: 
         - `--wobble`: The number of bases around defined fragile sites to be considered for merging.  
         - `--maxfill`: The maximum bases to fill in between adjacent genome maps.   
