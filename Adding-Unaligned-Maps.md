@@ -40,12 +40,11 @@ Options:
     * Most of these files should be identical to the content of `output/contigs/exp_refineFinal1/alignref_final/` with prefix identical to `--oricmap <original.cmap>`.   
     * A `<prefix>_unmapped.cmap` (e.g. `EXP_REFINEFINAL1_unmapped.cmap`) of all maps not aligned to the reference.   
 - `FSITEREPAIRED_FINAL.cmap`: resulting `--fsrcmap <fsiteRepaired.cmap>` merged with `EXP_REFINEFINAL1_unmapped.cmap`.   
-
+- A `FSITEREPAIRED_FINAL.idmap` file may be produced if there are conflicting map IDs during the merge.   
 
 
 
 ** **To Do** **
 - Add and output `calc_cmap_stats.pl` results to the script.   
 - Instead of writing to `cwd` when `--outdir` is not supplied, create a dir called `FSITEREPAIRED_FINAL` and output results there.   
-
 
