@@ -22,6 +22,6 @@
 
 5. Calculate summary cmap statistics on original and fragile-site-repaired consensus genome maps. 
 
-~~ Many files are created from a call to [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl). The content of the `--output <output folder>` is explained [here](Output-Structure). 
+!! Many files are created from a call to [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl). The content of the `--output <output folder>` is explained [here](Output-Structure). 
 
 
