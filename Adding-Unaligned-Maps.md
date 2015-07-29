@@ -6,7 +6,7 @@ The steps to do this are:
 1. Obtain unmapped maps from the original cmap, `exp_refineFinal1/EXP_REFINEFINAL1.cmap`, via an alignment to `reference.cmap` using `RefAligner` with the `--unmapped` option.  
 2. Merge the resulting `unmapped.cmap` with `EXP_REFINEFINAL1_fragileSiteRepaired.cmap` from a call to `fragileSiteRepair.pl`.  
 
-The standalone script `mergeUnmapped.pl` dies exactly this.  
+The standalone script `mergeUnmapped.pl` does exactly this.  
 ```
 Usage: mergeUnmapped.pl --ref <reference.cmap> --oricmap <original.cmap> --xmap <original.xmap> --errbin <original.errbin> --fsrcmap <fsiteRepaired.cmap> [--outdir <output_folder>]
 ```  
