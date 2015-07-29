@@ -24,7 +24,4 @@
 
 ~~ Many files are created from a call to [`fragileSiteRepair.pl`](https://github.com/ekfchan/BNG-FragileSiteRepair/blob/master/fragileSiteRepair.pl). The content of the `--output <output folder>` is explained [here](Output-Structure). 
 
-### ** TO DO **
-* An additional step to merge the resulting fragile-site-repaired consensus cmap with the list of unaligned cmaps from the original consensus map will be included.  
-* Additional workflow to call SV on the final fragile-site-repaird cmap will be included.   
 
